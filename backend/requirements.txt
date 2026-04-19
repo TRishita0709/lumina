@@ -1,0 +1,7 @@
+django>=4.2
+djangorestframework>=3.14
+django-cors-headers>=4.3
+groq>=0.9
+pypdf>=4.0
+python-dotenv>=1.0
+Pillow>=10.0
